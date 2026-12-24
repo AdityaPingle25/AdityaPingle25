@@ -3,7 +3,7 @@
 ### CSE (AI & ML) Student at PCCOE | Aspiring Full-Stack Developer
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://adityapingle-portfolio.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AdityaPingle25)
+
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pingleaditya03@gmail.com)
 
 ## 🚀 About Me
