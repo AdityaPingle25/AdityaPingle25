@@ -50,5 +50,5 @@ I'm a Computer Science student specializing in Artificial Intelligence and Machi
 <p align="center">
 <img src="https://github-stats-extended.vercel.app/api?username=AdityaPingle25&show_icons=true&theme=tokyonight&hide_border=true&v=2" alt="Aditya's GitHub stats" /></p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=AdityaPingle25&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=AdityaPingle25&theme=tokyonight&hide_border=true&v=2" alt="GitHub streak" />
 </p>
