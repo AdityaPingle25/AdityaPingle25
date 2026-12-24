@@ -1,80 +1,86 @@
-## Learning log
+# Learning Log
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=adityapingle25"><img src="https://www.gitskins.com/api/section/hero?username=adityapingle25&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F176667587%3Fu%3D28938fa8c93f3847c7aec872e9dc1ff9b512bac2%26v%3D4" alt="adityapingle25 hero visual" /></a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=adityapingle25](https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme\&utm_medium=readme\&utm_campaign=header_image\&utm_content=adityapingle25)">
+&#x20;   \<img src="[https://www.gitskins.com/api/section/hero?username=adityapingle25&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F176667587%3Fu%3D28938fa8c93f3847c7aec872e9dc1ff9b512bac2%26v%3D4](https://www.gitskins.com/api/section/hero?username=adityapingle25\&theme=zen\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F176667587%3Fu%3D28938fa8c93f3847c7aec872e9dc1ff9b512bac2%26v%3D4)" alt="Aditya Pingle hero visual" />
+&#x20; \</a>
+\</p>
 
-**Aditya Pingle** · Frontend or full-stack engineer
+# Aditya Pingle
 
-## Currently learning
+**CSE (AI & ML) Student | Aspiring Developer**
 
-> Building useful things and learning in public.
+## About Me
 
-**Learning next**
+I'm a Computer Science student specializing in Artificial Intelligence and Machine Learning at PCCOE.
 
-- HTML
-- JavaScript
-- TypeScript
+I'm passionate about technology, exploring new ideas, and building things that solve real-world problems.
 
-🌐 [Website](https://adityapingle-portfolio.vercel.app/) · 👥 **3** followers · **4** following
+- 🎓 Pursuing Computer Science Engineering (AI & ML) at PCCOE.
+- 💻 Exploring web development and software engineering.
+- 🚀 Focused on learning, building projects, and improving my skills.
+- 📸 Interested in photography.
+- 🎯 Working towards becoming a skilled full-stack developer.
 
-## Tools I’m practicing
+🌐 [Portfolio Website](https://adityapingle-portfolio.vercel.app/)
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=adityapingle25&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F176667587%3Fu%3D28938fa8c93f3847c7aec872e9dc1ff9b512bac2%26v%3D4" alt="adityapingle25 stack visual" />
-</p>
+## Tools I'm Practicing
 
-## Projects in progress
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/stack?username=adityapingle25&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F176667587%3Fu%3D28938fa8c93f3847c7aec872e9dc1ff9b512bac2%26v%3D4](https://www.gitskins.com/api/section/stack?username=adityapingle25\&theme=zen\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F176667587%3Fu%3D28938fa8c93f3847c7aec872e9dc1ff9b512bac2%26v%3D4)" alt="Aditya Pingle tech stack" />
+\</p>
 
-<details>
-<summary><b>Portfolio-Website</b> · JavaScript</summary>
+## Projects
 
-A selected project from this GitHub profile.<br/>
+\<details>
+\<summary>\<b>Portfolio-Website\</b> · JavaScript\</summary>
+
+My personal portfolio website.
+
 ⭐ 0 · 🍴 0
 
-[View repository](https://github.com/AdityaPingle25/Portfolio-Website)
-</details>
+[View Repository](https://github.com/AdityaPingle25/Portfolio-Website)
 
-<details>
-<summary><b>UniLink</b> · HTML</summary>
+\</details>
 
-A selected project from this GitHub profile.<br/>
+\<details>
+\<summary>\<b>UniLink\</b> · HTML\</summary>
+
+A project focused on building a useful platform.
+
 ⭐ 0 · 🍴 0
 
-[View repository](https://github.com/AdityaPingle25/UniLink)
-</details>
+[View Repository](https://github.com/AdityaPingle25/UniLink)
 
-<details>
-<summary><b>UniLink-Repo</b> · HTML</summary>
+\</details>
 
-FSDL <br/>
+\<details> \<summary>\<b>UniLink-Repo\</b> · HTML\</summary>
+
+FSDL project.
+
 ⭐ 0 · 🍴 0
 
-[View repository](https://github.com/AdityaPingle25/UniLink-Repo)
-</details>
+[View Repository](https://github.com/AdityaPingle25/UniLink-Repo)
 
-## Progress so far
+\</details>
+
+## Progress So Far
 
 - **Current streak:** 0 days
 - **Longest streak:** 3 days
 - **Active days:** 22 days
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=adityapingle25&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F176667587%3Fu%3D28938fa8c93f3847c7aec872e9dc1ff9b512bac2%26v%3D4" alt="adityapingle25 stats visual" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/stats?username=adityapingle25&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F176667587%3Fu%3D28938fa8c93f3847c7aec872e9dc1ff9b512bac2%26v%3D4](https://www.gitskins.com/api/section/stats?username=adityapingle25\&theme=zen\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F176667587%3Fu%3D28938fa8c93f3847c7aec872e9dc1ff9b512bac2%26v%3D4)" alt="GitHub statistics" />
+\</p>
 
-## Learning streak
+## Learning Streak
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=adityapingle25&theme=zen" alt="adityapingle25 contribution activity" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/heatmap?username=adityapingle25&theme=zen](https://www.gitskins.com/api/section/heatmap?username=adityapingle25\&theme=zen)" alt="GitHub contribution activity" />
+\</p>
 
-## Say hello
+## Connect With Me
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=adityapingle25&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F176667587%3Fu%3D28938fa8c93f3847c7aec872e9dc1ff9b512bac2%26v%3D4" alt="adityapingle25 social visual" />
-</p>
-
-<a href="https://github.com/adityapingle25">GitHub</a> · <a href="https://adityapingle-portfolio.vercel.app/">Website</a>
-
-<p align="center"><sub>Aditya Pingle · <a href="https://www.gitskins.com/readme-generator?template=community-student-remix-xzws">Student Remix</a> template by <a href="https://www.gitskins.com/creators/Frost-Asnyc">@Frost-Asnyc</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=student">Student</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=adityapingle25">GitSkins</a></sub></p>
+- [GitHub](https://github.com/adityapingle25)
+- [Portfolio Website](https://adityapingle-portfolio.vercel.app/)
