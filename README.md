@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Aditya Pingle
 
-### CSE (AI & ML) Student at PCCOE | Aspiring Full-Stack Developer
+### CSE (AI & ML) Student at PCCOE 
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://adityapingle-portfolio.vercel.app/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pingleaditya03@gmail.com)
